@@ -4,8 +4,8 @@
 
 # deixei a classe no modulo veiculo, dentro do pacote viagem
 # ai uso o import para trazer ela e fazer as simulacoes aqui
-from viagem.veiculo import Veiculo, VeiculoComReserva
-from viagem.resumo import resumir_viagens
+from viagem.veiculo_pratica import Veiculo, VeiculoComReserva
+from viagem.resumo_pratica import resumir_viagens
 
 
 def ler_numero(mensagem, aceitar_zero=False):
